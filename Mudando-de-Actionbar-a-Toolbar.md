@@ -68,6 +68,11 @@ Luego, genere un estilo específico para aplicar a esta Activity. Noten también
     `<item name="background">@color/colorPrimray</item>`
 `</style>`
 
+El resultado:
+
+![Actionbar](https://jav01.s3.amazonaws.com/assets/Github/materialdesign_actionbar.png)
+
+
 ## Migrando a Toolbar
 
 Finalmente, generar una Acitivity con la Toolbar, no es nada complejo. Sobre todo y lo más importante, es que no se pierden los items y la funcionalidad del menú realizado anteriormente.
@@ -110,5 +115,8 @@ En el **OnCreate**, llamamos e incluimos la Toolbar:
 `setSupportActionBar(toolbar);`
 
 ** Y listo!!! **
+
+![Toolbar](https://jav01.s3.amazonaws.com/assets/Github/materialdesign_toolbar.png)
+
 
 Los métodos del menú no cambian y se mantienen. Noten que el menú con el Widget de búsqueda sigue funcionando exactamente igual.
