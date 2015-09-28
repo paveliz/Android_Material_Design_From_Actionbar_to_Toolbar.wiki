@@ -40,7 +40,9 @@ En el OnCreate, agregué 3 detalles para hacer mas interesante la barra como por
 `getSupportActionBar().setDisplayShowHomeEnabled(true);`
 `getSupportActionBar().setIcon(R.drawable.ic_app);`
 
-En la sección de estilos por el contrario, sí hay un par de puntos interesantes. En primer lugar generé un recurso para especificar los colores y luego llamarlos desde los estilos:
+En la sección de estilos por el contrario, sí hay un par de puntos interesantes:
+
+1. En primer lugar generé un recurso para especificar los colores y luego llamarlos desde los estilos:
 
 `<resources>`
     `<color name="colorPrimray">#03A9F4</color>`
@@ -49,7 +51,7 @@ En la sección de estilos por el contrario, sí hay un par de puntos interesante
     `<color name="colorAccent">#FFD740</color>`
 `</resources>`
 
-Luego, genere un estilo específico para aplicar a esta Activity. Noten también que mi estilo generado deriva de AppCompat, para garantizar compatibilidad con las diferentes versiones de Android:
+2. Luego, genere un estilo específico para aplicar a esta Activity. Noten también que mi estilo generado deriva de AppCompat, para garantizar compatibilidad con las diferentes versiones de Android:
 
 `<style name="CustomActionBarTheme"`
     `parent="Theme.AppCompat.Light.DarkActionBar">`
